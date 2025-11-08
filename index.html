@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Custom Umbrella — Demo</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main class="page" role="main" aria-labelledby="page-title">
+            <section class="umbrella-wrap" aria-label="Umbrella preview">
+                <figure class="umbrella" id="umbrella">
+                    <div id="loader" class="loader"></div>
+                    <img
+                        class="main"
+                        id="umbrella-img"
+                        src="./src/images/Blue umbrella.png"
+                        alt="Umbrella"
+                    />
+                    <div
+                        class="logo-overlay"
+                        id="logoPreview"
+                        aria-hidden="true"
+                    >
+                        <img id="logoImg" alt="Logo preview overlay" src="" />
+                    </div>
+                </figure>
+            </section>
+
+            <aside class="controls" aria-labelledby="page-title">
+                <h1 id="page-title" class="title">Custom Umbrella</h1>
+
+                <br />
+                <br />
+                <div class="swatches" role="list" aria-label="Available colors">
+                    <button
+                        class="swatch selected"
+                        data-src="./src/images/Black umbrella.png"
+                        style="background: #2b2b2b"
+                    ></button>
+                    <button
+                        class="swatch"
+                        data-src="./src/images/Grey umbrella.png"
+                        style="background: #9aa0a6"
+                    ></button>
+                    <button
+                        class="swatch"
+                        data-src="./src/images/Navy umbrella.png"
+                        style="background: #0f3b5b"
+                    ></button>
+                    <button
+                        class="swatch"
+                        data-src="./src/images/Pink umbrella.png"
+                        style="background: #e91e6e"
+                    ></button>
+                    <button
+                        class="swatch"
+                        data-src="./src/images/Blue umbrella.png"
+                        style="background: #35c1ff"
+                    ></button>
+                    <button
+                        class="swatch"
+                        data-src="./src/images/Yellow umbrella.png"
+                        style="background: #ffd54a"
+                    ></button>
+                    <button
+                        class="swatch"
+                        data-src="./src/images/Orange umbrella.png"
+                        style="background: #ff8a1f"
+                    ></button>
+                    <button
+                        class="swatch"
+                        data-src="./src/images/Red umbrella.png"
+                        style="background: #ff4040"
+                    ></button>
+                </div>
+
+                <div class="subtitle">Customize your umbrella</div>
+                <div class="hint">
+                    Upload a logo for an instant preview.<br />
+                    <small class="info"
+                        >.png and .jpg files only. Max file size is 5MB.</small
+                    >
+                </div>
+
+                <div class="uploader-row">
+                    <label
+                        for="fileInput"
+                        class="upload-btn"
+                        role="button"
+                        tabindex="0"
+                    >
+                        <!--<path
+                                fill="currentColor"
+                                d="M5 20h14v-2H5v2zM11 16h2V8h3l-4-5-4 5h3v8z"
+                            />-->
+                        <img src="./src/images/upload_icon.svg" />
+                        <span>UPLOAD LOGO</span>
+                    </label>
+                    <input
+                        id="fileInput"
+                        type="file"
+                        accept=".png, .jpg, .jpeg"
+                    />
+                    <div id="error" class="error" style="display: none"></div>
+                </div>
+            </aside>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>
